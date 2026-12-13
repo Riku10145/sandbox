@@ -1,0 +1,12 @@
+name: Test new workflow startup
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "workflow started"
